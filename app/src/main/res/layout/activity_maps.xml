@@ -57,8 +57,35 @@
         android:name="com.google.android.gms.maps.SupportMapFragment"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/linearLayoutRutas"
         app:layout_constraintTop_toBottomOf="@+id/linearLayoutButtons"
         tools:context=".MapsActivity" />
+
+    <LinearLayout
+        android:id="@+id/linearLayoutRutas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:background="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <Button
+            android:id="@+id/btnRutaJSON"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="Ruta JSON" />
+
+        <Button
+            android:id="@+id/btnGoogleMapsIntent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:text="Abrir Maps" />
+    </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
